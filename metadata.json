@@ -1,0 +1,6 @@
+{
+  "name": "Talking Thomas",
+  "description": "Talking Thomas the Tank Engine app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
